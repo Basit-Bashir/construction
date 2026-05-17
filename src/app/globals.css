@@ -1,13 +1,14 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #0c0c0d;
-  --color-ink-soft: #141416;
-  --color-bone: #f4f1ea;
-  --color-bone-dim: #d8d3c7;
-  --color-ember: #c8612d;
-  --color-ember-bright: #e0762f;
-  --color-steel: #6b7079;
+  --color-ink: #FAF9F5;         /* Premium architectural warm ivory / chalk background */
+  --color-ink-soft: #EFEAE0;    /* Warm beige / gray background for cards and secondary blocks */
+  --color-bone: #0E0F10;        /* Deep architectural dark charcoal for primary typography */
+  --color-bone-dim: #545963;    /* Rich, elegant mid-dark slate gray for secondary typography */
+  --color-ember: #C8612D;       /* Terracotta Orange (brand main) - looks highly premium on ivory */
+  --color-ember-bright: #E26E35;/* Terracotta Orange Highlight */
+  --color-steel: #7E838F;       /* Steel mid-gray */
+  --color-white: #0E0F10;       /* Make all border-white / bg-white classes render as dark charcoal opacity */
 
   --font-display: "Bricolage Grotesque", sans-serif;
   --font-body: "Hanken Grotesk", sans-serif;
@@ -76,7 +77,7 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #2c2c2f;
+  background: #C4C0B6;
   border-radius: 10px;
 }
 
