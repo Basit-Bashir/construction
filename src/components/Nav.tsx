@@ -26,11 +26,10 @@ export default function Nav() {
       className="fixed top-0 left-0 right-0 z-[120]"
     >
       <div
-        className={`transition-all duration-500 ${
-          solid
+        className={`transition-all duration-500 ${solid
             ? "bg-ink/80 backdrop-blur-xl border-b border-white/6"
             : "bg-transparent"
-        }`}
+          }`}
       >
         <nav className="shell flex items-center justify-between py-5">
           <a href="#top" className="group flex items-center gap-3">
@@ -87,19 +86,16 @@ export default function Nav() {
               className="flex h-10 w-10 flex-col items-center justify-center gap-[5px] md:hidden"
             >
               <span
-                className={`h-px w-6 bg-bone transition-all ${
-                  open ? "translate-y-[6px] rotate-45" : ""
-                }`}
+                className={`h-px w-6 bg-bone transition-all ${open ? "translate-y-[6px] rotate-45" : ""
+                  }`}
               />
               <span
-                className={`h-px w-6 bg-bone transition-all ${
-                  open ? "opacity-0" : ""
-                }`}
+                className={`h-px w-6 bg-bone transition-all ${open ? "opacity-0" : ""
+                  }`}
               />
               <span
-                className={`h-px w-6 bg-bone transition-all ${
-                  open ? "-translate-y-[6px] -rotate-45" : ""
-                }`}
+                className={`h-px w-6 bg-bone transition-all ${open ? "-translate-y-[6px] -rotate-45" : ""
+                  }`}
               />
             </button>
           </div>

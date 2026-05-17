@@ -47,7 +47,7 @@ export default function Hero() {
       }
       const handleCanPlay = () => setVideoLoaded(true);
       video.addEventListener("canplay", handleCanPlay);
-      video.play().catch(() => {});
+      video.play().catch(() => { });
 
       return () => {
         window.removeEventListener("mousemove", onMove);
@@ -226,9 +226,8 @@ export default function Hero() {
           ].map((s, i) => (
             <div
               key={s.label}
-              className={`bg-ink/50 px-4 py-4 backdrop-blur-sm md:px-6 md:py-5 ${
-                i < 2 ? "border-r border-white/8" : ""
-              }`}
+              className={`bg-ink/50 px-4 py-4 backdrop-blur-sm md:px-6 md:py-5 ${i < 2 ? "border-r border-white/8" : ""
+                }`}
             >
               <div className="font-display text-lg font-extrabold text-ember md:text-2xl">
                 {s.value}

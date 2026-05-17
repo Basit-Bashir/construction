@@ -34,10 +34,8 @@ export default function Contact() {
               Let&apos;s Break Ground
             </span>
           </div>
-          <h2 className="font-display text-[clamp(2.2rem,6vw,5.5rem)] font-extrabold leading-[0.95] tracking-[-0.02em]">
-            Start a conversation
-            <br />
-            about your <span className="text-ember">next project.</span>
+          <h2 className="font-display text-[clamp(1.8rem,4.5vw,3.6rem)] font-extrabold leading-[1.05] tracking-[-0.02em]">
+            Start a conversation about your <span className="text-ember">next project.</span>
           </h2>
         </div>
 

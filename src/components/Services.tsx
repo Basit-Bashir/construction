@@ -47,10 +47,8 @@ export default function Services() {
                 What We Do
               </span>
             </div>
-            <h2 className="font-display text-[clamp(2rem,5vw,4.4rem)] font-extrabold leading-[0.98] tracking-[-0.02em]">
-              Four ways we
-              <br />
-              move projects forward.
+            <h2 className="font-display text-[clamp(1.8rem,4vw,3.2rem)] font-extrabold leading-[1.05] tracking-[-0.02em]">
+              Four ways we move projects forward.
             </h2>
           </div>
           <p className="max-w-xs text-[14px] leading-relaxed text-bone-dim">
@@ -77,17 +75,15 @@ export default function Services() {
                 />
                 <div className="relative flex items-start gap-5 px-5 py-7 transition-all duration-300 md:gap-6 md:px-8 md:py-9">
                   <span
-                    className={`font-display text-sm font-bold transition-colors ${
-                      active === i ? "text-ink" : "text-ember"
-                    }`}
+                    className={`font-display text-sm font-bold transition-colors ${active === i ? "text-ink" : "text-ember"
+                      }`}
                   >
                     {s.n}
                   </span>
                   <div className="flex-1">
                     <h3
-                      className={`font-display text-2xl font-extrabold tracking-tight transition-colors md:text-4xl ${
-                        active === i ? "text-ink" : "text-bone"
-                      }`}
+                      className={`font-display text-2xl font-extrabold tracking-tight transition-colors md:text-4xl ${active === i ? "text-ink" : "text-bone"
+                        }`}
                     >
                       {s.title}
                     </h3>
@@ -104,11 +100,10 @@ export default function Services() {
                     </motion.p>
                   </div>
                   <span
-                    className={`mt-1 transition-all duration-300 ${
-                      active === i
+                    className={`mt-1 transition-all duration-300 ${active === i
                         ? "rotate-0 text-ink"
                         : "-rotate-45 text-steel"
-                    }`}
+                      }`}
                   >
                     <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
                       <path

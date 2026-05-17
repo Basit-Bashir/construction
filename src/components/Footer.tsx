@@ -90,7 +90,7 @@ export default function Footer() {
                     d="M1 7H13M13 7L8 2M13 7L8 12"
                     stroke="currentColor"
                     strokeWidth="1.6"
-                />
+                  />
                 </svg>
               </button>
             </div>

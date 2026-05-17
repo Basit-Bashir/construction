@@ -63,10 +63,8 @@ export default function Process() {
               The New Path Way
             </span>
           </div>
-          <h2 className="font-display text-[clamp(2rem,5vw,4.4rem)] font-extrabold leading-[0.98] tracking-[-0.02em]">
-            A framework that goes
-            <br />
-            beyond construction.
+          <h2 className="font-display text-[clamp(1.8rem,4vw,3.2rem)] font-extrabold leading-[1.05] tracking-[-0.02em]">
+            A framework that goes beyond construction.
           </h2>
         </div>
 
