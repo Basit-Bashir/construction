@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0c0c0d;
+  --color-ink-soft: #141416;
+  --color-bone: #f4f1ea;
+  --color-bone-dim: #d8d3c7;
+  --color-ember: #c8612d;
+  --color-ember-bright: #e0762f;
+  --color-steel: #6b7079;
+
+  --font-display: "Bricolage Grotesque", sans-serif;
+  --font-body: "Hanken Grotesk", sans-serif;
+}
+
+/* Shared layout shell — consistent generous gutters everywhere */
+.shell {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 2rem;
+}
+@media (min-width: 768px) {
+  .shell {
+    padding-inline: 4rem;
+  }
+}
+@media (min-width: 1280px) {
+  .shell {
+    padding-inline: 5rem;
+  }
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("https://fonts.gstatic.com/s/bricolagegrotesque/v7/3y9U6as8bTXq_nANBjzKo3IeZx8z6up5BeSl5jBNz_19PpbpsZsKjs.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Hanken Grotesk";
+  src: url("https://fonts.gstatic.com/s/hankengrotesk/v11/ieVq2YZDLWuGJpnzaiwFXS9tYvBR3-NyqQ.woff2") format("woff2");
+  font-weight: 300 800;
+  font-display: swap;
+}
+
+/* Tailwind v4 Preflight already resets margin, padding & box-sizing */
+
+html {
+  -webkit-font-smoothing: antialiased;
+  position: relative;
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-bone);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  position: relative;
+}
+
+::selection {
+  background: var(--color-ember);
+  color: var(--color-ink);
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-ink);
+}
+::-webkit-scrollbar-thumb {
+  background: #2c2c2f;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-ember);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.grain::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  pointer-events: none;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.text-stroke {
+  -webkit-text-stroke: 1px var(--color-bone-dim);
+  color: transparent;
+}
+
+.text-stroke-ember {
+  -webkit-text-stroke: 1.5px var(--color-ember);
+  color: transparent;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 38s linear infinite;
+}
+
+@keyframes scrollcue {
+  0% { transform: translateY(0); opacity: 0; }
+  35% { opacity: 1; }
+  70% { opacity: 1; }
+  100% { transform: translateY(14px); opacity: 0; }
+}
+.scroll-cue {
+  animation: scrollcue 2s ease-in-out infinite;
+}
