@@ -91,7 +91,7 @@ export default function Portfolio() {
                 alt={p.title}
                 className="h-full w-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-110"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/20 to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-ink via-ink/20 to-transparent" />
               <div className="absolute left-0 top-0 m-5 flex h-10 w-10 items-center justify-center border border-bone/30 font-display text-xs font-bold text-bone">
                 {String(i + 1).padStart(2, "0")}
               </div>

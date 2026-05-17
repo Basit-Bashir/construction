@@ -62,7 +62,7 @@ export default function Hero() {
     <section
       ref={ref}
       id="top"
-      className="relative h-[100svh] overflow-hidden bg-[#0c0c0d]"
+      className="relative h-svh overflow-hidden bg-[#0c0c0d]"
     >
       {/* LAYER 1 — background video */}
       <motion.div
@@ -90,9 +90,9 @@ export default function Hero() {
         {/* gradient overlays */}
         <motion.div
           style={{ opacity: overlayOpacity }}
-          className="absolute inset-0 bg-gradient-to-b from-[#0c0c0d]/60 via-[#0c0c0d]/30 to-[#0c0c0d]"
+          className="absolute inset-0 bg-linear-to-b from-[#0c0c0d]/60 via-[#0c0c0d]/30 to-[#0c0c0d]"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#0c0c0d]/70 via-transparent to-[#0c0c0d]/20" />
+        <div className="absolute inset-0 bg-linear-to-r from-[#0c0c0d]/70 via-transparent to-[#0c0c0d]/20" />
       </motion.div>
 
       {/* LAYER 2 — subtle grid lines */}
@@ -213,7 +213,7 @@ export default function Hero() {
         </div>
 
         {/* ── bottom area: stat badges ── */}
-         <motion.div
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1.35, duration: 0.8 }}

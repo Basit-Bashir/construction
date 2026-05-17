@@ -23,12 +23,12 @@ export default function Nav() {
       initial={{ y: -80, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1], delay: 0.3 }}
-      className="fixed top-0 left-0 right-0 z-[120]"
+      className="fixed top-0 left-0 right-0 z-120"
     >
       <div
         className={`transition-all duration-500 ${solid
-            ? "bg-ink/80 backdrop-blur-xl border-b border-white/6"
-            : "bg-transparent"
+          ? "bg-ink/80 backdrop-blur-xl border-b border-white/6"
+          : "bg-transparent"
           }`}
       >
         <nav className="shell flex items-center justify-between py-5">
@@ -55,11 +55,10 @@ export default function Nav() {
               <li key={l.href}>
                 <a
                   href={l.href}
-                  className={`group relative text-[13px] font-medium tracking-wide transition-colors ${
-                    solid
+                  className={`group relative text-[13px] font-medium tracking-wide transition-colors ${solid
                       ? "text-bone-dim hover:text-bone"
                       : "text-[#d8d3c7] hover:text-[#f4f1ea]"
-                  }`}
+                    }`}
                 >
                   {l.label}
                   <span className="absolute -bottom-1 left-0 h-px w-0 bg-ember transition-all duration-300 group-hover:w-full" />
@@ -71,28 +70,24 @@ export default function Nav() {
           <div className="flex items-center gap-4">
             <a
               href="tel:555-000-1234"
-              className={`hidden text-[13px] font-medium tracking-wide transition-colors hover:text-ember lg:block ${
-                solid ? "text-bone-dim" : "text-[#d8d3c7]"
-              }`}
+              className={`hidden text-[13px] font-medium tracking-wide transition-colors hover:text-ember lg:block ${solid ? "text-bone-dim" : "text-[#d8d3c7]"
+                }`}
             >
               555&nbsp;000&nbsp;1234
             </a>
             <a
               href="#contact"
-              className={`group relative hidden overflow-hidden border px-6 py-2.5 text-[12px] font-semibold uppercase tracking-[0.14em] md:block transition-all duration-300 ${
-                solid
+              className={`group relative hidden overflow-hidden border px-6 py-2.5 text-[12px] font-semibold uppercase tracking-[0.14em] md:block transition-all duration-300 ${solid
                   ? "border-bone/20 text-bone hover:text-ink"
                   : "border-[#f4f1ea]/20 text-[#f4f1ea] hover:text-[#0c0c0d]"
-              }`}
+                }`}
             >
-              <span className={`relative z-10 transition-colors duration-300 ${
-                solid ? "group-hover:text-ink" : "group-hover:text-[#0c0c0d]"
-              }`}>
+              <span className={`relative z-10 transition-colors duration-300 ${solid ? "group-hover:text-ink" : "group-hover:text-[#0c0c0d]"
+                }`}>
                 Start a Project
               </span>
-              <span className={`absolute inset-0 -translate-y-full transition-transform duration-300 group-hover:translate-y-0 ${
-                solid ? "bg-ember" : "bg-[#f4f1ea]"
-              }`} />
+              <span className={`absolute inset-0 -translate-y-full transition-transform duration-300 group-hover:translate-y-0 ${solid ? "bg-ember" : "bg-[#f4f1ea]"
+                }`} />
             </a>
             <button
               aria-label="Menu"
@@ -100,19 +95,16 @@ export default function Nav() {
               className="flex h-10 w-10 flex-col items-center justify-center gap-[5px] md:hidden"
             >
               <span
-                className={`h-px w-6 transition-all ${
-                  solid ? "bg-bone" : "bg-[#f4f1ea]"
-                } ${open ? "translate-y-[6px] rotate-45" : ""}`}
+                className={`h-px w-6 transition-all ${solid ? "bg-bone" : "bg-[#f4f1ea]"
+                  } ${open ? "translate-y-[6px] rotate-45" : ""}`}
               />
               <span
-                className={`h-px w-6 transition-all ${
-                  solid ? "bg-bone" : "bg-[#f4f1ea]"
-                } ${open ? "opacity-0" : ""}`}
+                className={`h-px w-6 transition-all ${solid ? "bg-bone" : "bg-[#f4f1ea]"
+                  } ${open ? "opacity-0" : ""}`}
               />
               <span
-                className={`h-px w-6 transition-all ${
-                  solid ? "bg-bone" : "bg-[#f4f1ea]"
-                } ${open ? "-translate-y-[6px] -rotate-45" : ""}`}
+                className={`h-px w-6 transition-all ${solid ? "bg-bone" : "bg-[#f4f1ea]"
+                  } ${open ? "translate-y-[-6px] -rotate-45" : ""}`}
               />
             </button>
           </div>
